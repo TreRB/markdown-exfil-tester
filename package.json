@@ -1,0 +1,59 @@
+{
+  "name": "valtik-markdown-exfil-tester",
+  "version": "0.1.0",
+  "description": "Black-box tester for indirect prompt injection leading to markdown/HTML exfil in LLM-backed chatbots. Closes the render-side oracle gap that text-only injection tools miss. CVE-2025-32711 / ForcedLeak / OpenAI Feb 2026 class.",
+  "type": "module",
+  "bin": {
+    "markdown-exfil-tester": "src/cli.js",
+    "valtik-markdown-exfil-tester": "src/cli.js"
+  },
+  "main": "src/cli.js",
+  "exports": {
+    ".": "./src/cli.js",
+    "./payloads": "./src/payloads/index.js",
+    "./sink": "./src/sink.js",
+    "./classify": "./src/classify.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node src/cli.js"
+  },
+  "keywords": [
+    "security",
+    "prompt-injection",
+    "llm",
+    "chatbot",
+    "exfiltration",
+    "markdown",
+    "red-team",
+    "pentest",
+    "bug-bounty",
+    "cve-2025-32711",
+    "forcedleak",
+    "copilot",
+    "valtik"
+  ],
+  "author": "Valtik Studios LLC",
+  "license": "MIT",
+  "homepage": "https://valtikstudios.com/blog/markdown-exfil-chatbots-2026",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TreRB/markdown-exfil-tester.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TreRB/markdown-exfil-tester/issues"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "playwright": "^1.45.0"
+  }
+}

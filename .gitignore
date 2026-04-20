@@ -1,0 +1,21 @@
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+.idea/
+.vscode/
+coverage/
+*.tgz
+
+# playwright
+playwright-report/
+test-results/
+.cache/
+~/.cache/ms-playwright/
+
+# tool output
+markdown-exfil-tester-output/
+/tmp/markdown-exfil-tester-*/
+deliver-*.md
+deliver-*.html
